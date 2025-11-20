@@ -1,0 +1,94 @@
+/* Global */
+body {
+    background-color: #f5f7fb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.main-bg {
+    background: radial-gradient(circle at top left, #fdfcfb, #e0f2fe);
+}
+
+/* Navbar */
+.navbar-brand {
+    letter-spacing: 0.04em;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+}
+
+/* Hero section */
+.hero-section {
+    min-height: 60vh;
+}
+
+.hero-title {
+    font-size: 2.25rem;
+}
+
+.hero-image-wrapper {
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.hero-image {
+    object-fit: cover;
+}
+
+/* Products */
+.product-card {
+    border-radius: 1rem;
+    border: 1px solid #e5e7eb;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    background-color: #ffffff;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    border-color: #bfdbfe;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+/* Order cards */
+.order-card {
+    border-radius: 1rem;
+    border: 1px solid #e5e7eb;
+    background-color: #ffffff;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.order-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+/* Contact cards */
+.contact-card {
+    border-radius: 1rem;
+    border: 1px solid #e5e7eb;
+    background-color: #ffffff;
+}
+
+/* Buttons */
+.btn-primary {
+    border-radius: 999px;
+}
+
+.btn-outline-primary,
+.btn-outline-secondary,
+.btn-outline-success {
+    border-radius: 999px;
+}
+
+/* Cart table */
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+}

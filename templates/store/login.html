@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-5 col-lg-4">
+    <div class="card shadow-sm border-0 rounded-4">
+      <div class="card-body p-4 p-md-5">
+        <h2 class="fw-bold mb-3 text-center">Login</h2>
+        <p class="text-muted text-center mb-4">
+          Log in to manage your Surves Dairy orders.
+        </p>
+
+        <form method="post" novalidate>
+          {% csrf_token %}
+
+          <!-- Username -->
+          <div class="mb-3">
+            <label class="form-label" for="id_username">Username</label>
+            {{ form.username }}
+            {% if form.username.errors %}
+              <div class="text-danger small">
+                {{ form.username.errors|striptags }}
+              </div>
+            {% endif %}
+          </div>
+
+          <!-- Password -->
+          <div class="mb-3">
+            <label class="form-label" for="id_password">Password</label>
+            {{ form.password }}
+            {% if form.password.errors %}
+              <div class="text-danger small">
+                {{ form.password.errors|striptags }}
+              </div>
+            {% endif %}
+          </div>
+
+          <!-- Non-field errors -->
+          {% if form.non_field_errors %}
+            <div class="text-danger small mb-3">
+              {{ form.non_field_errors|striptags }}
+            </div>
+          {% endif %}
+
+          <button type="submit" class="btn btn-primary w-100 rounded-pill">
+            Login
+          </button>
+        </form>
+
+        <p class="small text-center text-muted mt-3 mb-0">
+          Don’t have an account yet?
+          <a href="{% url 'register' %}">Register</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Add Bootstrap classes to Django-generated inputs
+  (function() {
+    const inputs = document.querySelectorAll("#id_username, #id_password");
+    inputs.forEach((input) => {
+      input.classList.add("form-control");
+    });
+  })();
+</script>
+{% endblock %}

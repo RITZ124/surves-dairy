@@ -1,0 +1,262 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero-section py-5">
+  <div class="row align-items-center g-4">
+    <div class="col-md-6">
+      <h1 class="fw-bold mb-3 hero-title">
+        Fresh. Pure. Local.
+        <br>
+        <span class="text-primary">Surves Dairy</span>
+      </h1>
+      <p class="lead mb-4">
+        Premium <strong>Desi Eggs</strong>, <strong>Desi Chicken</strong>,
+        <strong>Gir Gai Milk</strong> & <strong>Gir Gai Ghee</strong> delivered
+        directly from our farm to your home.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="{% url 'product_list' %}" class="btn btn-primary btn-lg rounded-pill">
+          Order Online
+        </a>
+        <a href="#products-section" class="btn btn-outline-primary btn-lg rounded-pill">
+          View Products
+        </a>
+      </div>
+      <p class="small text-muted mt-3 mb-0">
+        Same-day delivery available in selected areas. Cash on Delivery & UPI supported.
+      </p>
+    </div>
+    <div class="col-md-6 text-center">
+      <!-- If you add an image "static/images/dairy-hero.jpg" it will show here -->
+      <div class="hero-image-wrapper">
+        <img src="{% static 'images/dairy-hero.jpg' %}" alt="Surves Dairy Products"
+             class="img-fluid rounded-4 shadow-sm hero-image">
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="my-5">
+
+<!-- PRODUCTS SECTION -->
+<section id="products-section" class="py-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="fw-bold mb-0">Our Products</h2>
+    <span class="text-muted small">100% quality checked • Farm-fresh</span>
+  </div>
+
+  <div class="row g-4">
+    <!-- Desi Egg -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-bold">Desi Egg</h5>
+          <p class="card-text small flex-grow-1">
+            Naturally fed country hens. Rich in protein and nutrients, perfect for daily breakfast.
+          </p>
+          <ul class="small mb-3">
+            <li>Sold per piece (packs available)</li>
+            <li>Fresh daily collection</li>
+          </ul>
+          <a href="{% url 'product_list' %}" class="btn btn-outline-primary btn-sm mt-auto">
+            Order Desi Eggs
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desi Chicken -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-bold">Desi Chicken</h5>
+          <p class="card-text small flex-grow-1">
+            Free-range desi chickens with authentic taste and better texture for traditional recipes.
+          </p>
+          <ul class="small mb-3">
+            <li>Sold per chicken</li>
+            <li>Cleaned & cut on request</li>
+          </ul>
+          <a href="{% url 'product_list' %}" class="btn btn-outline-primary btn-sm mt-auto">
+            Order Desi Chicken
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gir Gai Milk -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-bold">Gir Gai Milk</h5>
+          <p class="card-text small flex-grow-1">
+            A2 Gir cow milk with natural goodness, delivered in food-grade bottles.
+          </p>
+          <ul class="small mb-3">
+            <li>Sold per litre (half litre available)</li>
+            <li>Morning & evening slots</li>
+          </ul>
+          <a href="{% url 'product_list' %}" class="btn btn-outline-primary btn-sm mt-auto">
+            Order Gir Gai Milk
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gir Gai Ghee -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card h-100">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-bold">Gir Gai Ghee</h5>
+          <p class="card-text small flex-grow-1">
+            Traditional bilona method Gir cow ghee with rich aroma and high nutritional value.
+          </p>
+          <ul class="small mb-3">
+            <li>Sold per kg (0.5 kg also available)</li>
+            <li>Packed in glass jars</li>
+          </ul>
+          <a href="{% url 'product_list' %}" class="btn btn-outline-primary btn-sm mt-auto">
+            Order Gir Gai Ghee
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="my-5">
+
+<!-- HOW TO ORDER SECTION -->
+<section id="order-section" class="py-4">
+  <h2 class="fw-bold mb-3">How to Order</h2>
+  <p class="text-muted mb-4">
+    Choose the most convenient way to order from Surves Dairy.
+  </p>
+
+  <div class="row g-4">
+    <!-- Order Online -->
+    <div class="col-md-4">
+      <div class="card h-100 order-card">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">1. Order Online</h5>
+          <p class="card-text small">
+            Browse products, select quantity, add to cart, and complete your order with:
+          </p>
+          <ul class="small">
+            <li>Cash On Delivery (COD)</li>
+            <li>Online UPI / Google Pay / PhonePe (manual confirmation)</li>
+          </ul>
+          <p class="small text-muted">
+            This button takes you to the online ordering page.
+          </p>
+          <a href="{% url 'product_list' %}" class="btn btn-primary btn-sm rounded-pill mt-2">
+            Go to Online Ordering
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order by Calling -->
+    <div class="col-md-4">
+      <div class="card h-100 order-card">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">2. Order by Calling</h5>
+          <p class="card-text small">
+            Prefer talking directly? Call us and place your order in a few seconds.
+          </p>
+          <div class="d-flex flex-column gap-2 mt-3">
+            <a href="tel:+918624920565" class="btn btn-outline-primary btn-sm rounded-pill">
+              Call Now: +91 8624920565
+            </a>
+          </div>
+          <p class="small text-muted mt-2">
+            Share your name, address, and products. We’ll confirm delivery time on the call.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order by Visiting Home -->
+    <div class="col-md-4">
+      <div class="card h-100 order-card">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">3. Visit Our Home Address</h5>
+          <p class="card-text small">
+            You can also visit our home location to place orders or pick up products directly.
+          </p>
+          <p class="small mb-2">
+            <strong>Address:</strong><br>
+            Surves Dairy<br>
+            925, Shanivar Peth,<br>
+            Gurubramha Apartment, Flat No.301, 2nd Floor,<br>
+            Satara, 415002
+          </p>
+          <a href="https://maps.google.com/?q=925,+Shanivar+Peth,+Gurubramha+Apartment,+Flat+No.301,+2nd+Floor,+Satara,+415002"
+             target="_blank"
+             class="btn btn-outline-secondary btn-sm rounded-pill">
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="my-5">
+
+<!-- CONTACT SECTION -->
+<section id="contact-section" class="py-4">
+  <h2 class="fw-bold mb-3">Contact Us</h2>
+  <p class="text-muted mb-4">
+    Have questions about our dairy products, delivery timing, or bulk orders? Reach out anytime.
+  </p>
+
+  <div class="row g-4">
+    <!-- Call -->
+    <div class="col-md-4">
+      <div class="contact-card p-3 h-100">
+        <h6 class="fw-bold mb-2">Call</h6>
+        <p class="small mb-2">
+          Talk directly with Surves Dairy for quick orders & queries.
+        </p>
+        <a href="tel:+918624920565" class="btn btn-outline-primary btn-sm rounded-pill">
+          +91 8624920565
+        </a>
+      </div>
+    </div>
+
+    <!-- WhatsApp -->
+    <div class="col-md-4">
+      <div class="contact-card p-3 h-100">
+        <h6 class="fw-bold mb-2">WhatsApp</h6>
+        <p class="small mb-2">
+          Send your order details or questions on WhatsApp.
+        </p>
+        <a href="https://wa.me/918624920565" target="_blank"
+           class="btn btn-outline-success btn-sm rounded-pill">
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Location -->
+    <div class="col-md-4">
+      <div class="contact-card p-3 h-100">
+        <h6 class="fw-bold mb-2">Location on Google Maps</h6>
+        <p class="small mb-2">
+          Customers can easily find Surves Dairy on Google Maps.
+        </p>
+        <a href="https://maps.google.com/?q=925,+Shanivar+Peth,+Gurubramha+Apartment,+Flat+No.301,+2nd+Floor,+Satara,+415002"
+           target="_blank"
+           class="btn btn-outline-secondary btn-sm rounded-pill">
+          View Location
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
